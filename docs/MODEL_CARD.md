@@ -209,12 +209,13 @@ See [docs/REPRODUCIBILITY.md](REPRODUCIBILITY.md) for step-by-step instructions.
 ## Citation
 
 ```bibtex
-@inproceedings{bali2025neuraltimecapsule,
-  title={Neural Time Capsule: Forecasting Urban Development Through Multi-Decadal Spatio-Temporal ConvLSTM},
-  author={Bali, Rohan},
-  booktitle={CVPR},
-  year={2025},
-  url={https://github.com/rohanbalixz/NeuralTimeCapsule}
+@misc{bali2025neuraltimecapsule,
+  title  = {Neural Time Capsule: Forecasting Urban Development Through Multi-Decadal
+            Spatio-Temporal ConvLSTM with Built-Up and Road Network Inputs},
+  author = {Bali, Rohan},
+  year   = {2025},
+  note   = {Unpublished project report},
+  url    = {https://github.com/rohanbalixz/NeuralTimeCapsule}
 }
 ```
 

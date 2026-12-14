@@ -4,13 +4,12 @@
 
 ### *Forecasting Urban Development Through Multi-Decadal Spatio-Temporal Deep Learning*
 
-[![Paper](https://img.shields.io/badge/Paper-Read_Now-success?style=for-the-badge)](https://github.com/rohanbalixz/NeuralTimeCapsule/blob/main/paper/Bali2025_NeuralTimeCapsule_UrbanGrowthPrediction.pdf)
-[![arXiv](https://img.shields.io/badge/arXiv-Coming_Soon-red?style=for-the-badge)](https://arxiv.org/)
+[![Report](https://img.shields.io/badge/Report-PDF-lightgrey?style=for-the-badge)](https://github.com/rohanbalixz/NeuralTimeCapsule/blob/main/paper/Bali2025_NeuralTimeCapsule_UrbanGrowthPrediction.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.10+-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 
-**ConvLSTM-based urban growth prediction achieving 0.000218 MSE and 67% improvement over U-Net**
+**An earlier, exploratory ConvLSTM study of urban growth (2025), superseded by the channel-count benchmark**
 
 [Quick Start](#-quick-start) • [Results](#-results--visualizations) • [Documentation](#-documentation) • [Citation](#-citation)
 
@@ -26,9 +25,9 @@
 <tr>
 <td width="50%">
 
-### **State-of-the-Art Performance**
-- **67% improvement** over U-Net baseline
-- **93% error reduction** with dual-channel architecture
+### **Reported Results (MSE; see the note above)**
+- 67% lower MSE than the U-Net baseline
+- 93% lower MSE with the dual-channel input
 - MSE: **0.000218** | MAE: **0.0165** | RMSE: **0.0303**
 
 ### **Computational Efficiency**
@@ -440,8 +439,7 @@ NeuralTimeCapsule/
 ├── docs/                               # Comprehensive documentation
 │   ├── INSTALLATION.md
 │   ├── MODEL_CARD.md
-│   ├── CONTRIBUTING.md
-│   └── SUBMISSION_READY.md
+│   └── CONTRIBUTING.md
 │
 ├── tests/                              # Unit tests
 │   └── test_model.py
@@ -540,15 +538,17 @@ git push origin feature/amazing-feature
 If you use this work in your research, please cite:
 
 ```bibtex
-@inproceedings{bali2025neuraltimecapsule,
-  title={Neural Time Capsule: Forecasting Urban Development Through Multi-Decadal 
-         Spatio-Temporal ConvLSTM with Built-Up and Road Network Inputs},
-  author={Bali, Rohan},
-  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  year={2025},
-  url={https://github.com/rohanbalixz/NeuralTimeCapsule}
+@misc{bali2025neuraltimecapsule,
+  title  = {Neural Time Capsule: Forecasting Urban Development Through Multi-Decadal
+            Spatio-Temporal ConvLSTM with Built-Up and Road Network Inputs},
+  author = {Bali, Rohan},
+  year   = {2025},
+  note   = {Unpublished project report},
+  url    = {https://github.com/rohanbalixz/NeuralTimeCapsule}
 }
 ```
+
+This is an unpublished project report. For the peer-reviewed work that supersedes it, cite the [GeoAI 2026 paper](https://zenodo.org/records/20278403) (see the note at the top).
 
 ### BibTeX File
 
@@ -723,7 +723,7 @@ scipy>=1.12.0
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/NeuralTimeCapsule.git
+git clone https://github.com/rohanbalixz/NeuralTimeCapsule.git
 cd NeuralTimeCapsule
 
 # Create conda environment (recommended)
@@ -1013,20 +1013,6 @@ NeuralTimeCapsule/
 - Cross-validation with international urban growth datasets
 - Ablation studies on feature importance and architecture choices
 
-## Citation
-
-If you use this work in your research, please cite:
-
-```bibtex
-@software{neuraltimecapsule2025,
-  title={NeuralTimeCapsule: Urban Growth Prediction with ConvLSTM},
-  author={Research Team},
-  year={2025},
-  version={1.0},
-  url={https://github.com/yourusername/NeuralTimeCapsule},
-  note={Deep learning framework for continental-scale urban expansion forecasting}
-}
-```
 
 ## Acknowledgments
 
